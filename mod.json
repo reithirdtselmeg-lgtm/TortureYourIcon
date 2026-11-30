@@ -1,0 +1,12 @@
+
+{
+  "geode": "6.0.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "reithirdtselmeg-lgtm.torture-your-icon",
+  "name": "TORTURE YOUR ICON!",
+  "version": "v1.0.0",
+  "developer": "reithirdtselmeg-lgtm",
+  "description": "A Geometry Dash mod that gives your player icon unusual visual effects."
+}
