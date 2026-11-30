@@ -1,8 +1,11 @@
+
 #include <Geode/Geode.hpp>
 #include <Geode/modify/MenuLayer.hpp>
+#include <Geode/modify/PauseLayer.hpp>
 
 using namespace geode::prelude;
 
+// Main menu entrance
 class $modify(TortureMenuLayer, MenuLayer) {
     bool init() {
         if (!MenuLayer::init()) {
@@ -26,6 +29,41 @@ class $modify(TortureMenuLayer, MenuLayer) {
         }
 
         return true;
+    }
+
+    void onTortureRoom(CCObject*) {
+        FLAlertLayer::create(
+            "TORTURE ROOM",
+            "Your icon's room is under construction!",
+            "OK"
+        )->show();
+    }
+};
+
+// Pause menu entrance
+class $modify(TorturePauseLayer, PauseLayer) {
+    void customSetup() {
+        PauseLayer::customSetup();
+
+        auto sprite = ButtonSprite::create("TORTURE ROOM");
+
+        auto button = CCMenuItemSpriteExtra::create(
+            sprite,
+            this,
+            menu_selector(TorturePauseLayer::onTortureRoom)
+        );
+
+        auto menu = CCMenu::create();
+        menu->addChild(button);
+
+        auto winSize = CCDirector::sharedDirector()->getWinSize();
+        menu->setPosition({
+            winSize.width / 2.f,
+            winSize.height - 75.f
+        });
+
+        menu->setID("torture-room-pause-menu"_spr);
+        this->addChild(menu, 100);
     }
 
     void onTortureRoom(CCObject*) {
