@@ -1,18 +1,15 @@
-TORTURE YOUR ICON!
+# TORTURE YOUR ICON!
 
-TORTURE YOUR ICON! is a Geometry Dash mod that lets you interact with, torture, and comfort your player icon in a dedicated Torture Room.
+Interact with, torture, and comfort your player icon in a dedicated **Torture Room**.
 
-Features
+## Features
 
-- Torture Room accessible from the main menu and pause menu.
-- Live preview of your currently equipped icon.
-- Temporary, stackable torture effects.
-- Ultimate Torture button to activate every effect simultaneously.
-- Animated emotional reactions and speech bubbles.
-- Five emotional phases: Confused, Annoyed, Sad, Desperate, and Short Crying.
-- Persistent emotional state between visits.
-- Comfort button with multiple recovery interactions.
-
-Development
-
-This mod is currently in early development. Features listed above are planned and may not all be implemented yet.
+- Torture Room button on the main menu and the pause menu.
+- Live preview of your currently equipped icon (colors and glow included).
+- 8 temporary, stackable torture effects: Spin, Shake, Squish, Tickle, Rainbow, Flicker, Bounce, Zoom.
+- Tap your icon to poke it.
+- **Ultimate Torture** fires every effect at once.
+- Animated reactions and speech bubbles across five emotional phases: Confused, Annoyed, Sad, Desperate and Short Crying.
+- Emotional state is saved between visits.
+- **Comfort** button with four different recovery interactions: Pet, Hug, Sing and Snack.
+- Settings for effect duration, speech bubbles and idle chatter.
